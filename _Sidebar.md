@@ -1,0 +1,6 @@
+- [Connection](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Connection)
+- Features
+  - [Create or Drop Scripts](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Features-%7C-Create-or-Drop-Scripts)
+  - [Object Properties](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Features-%7C-Object-Properties)
+  - [Quick Search](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Features-%7C-Quick-Search)
+- Object Types

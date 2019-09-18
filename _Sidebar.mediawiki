@@ -1,6 +1,0 @@
-* Connection
-* Features
-** Create or Drop Scripts
-** Object Properties
-** Quick Search
-* Object Types
