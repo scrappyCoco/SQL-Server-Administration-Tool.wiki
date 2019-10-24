@@ -1,9 +1,12 @@
-SQL Server Administration Tool use connection, created by DataGrip. Thus, at first step there should be created connection before use this plugin.
+SQL Server Administration Tool uses connection, created by the DataGrip. Thus, at the first step there should be created connection before use this plugin.
 
-After connection is created in DataGrip, you can attach it to MS SQL by two ways:
+When the connection is created in the DataGrip, you can attach it to MS SQL by two ways:
+- Using "Attach connection" button in MS SQL Tool window and choosing appropriate connection in the popup
+![First way](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/CreateConnection1.png)
 - Using context menu over created connection to your SQL Server
-- Using "Attach connection" button in MS SQL Tool window and choosing appropriate connection in popup
+![Second way](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/CreateConnection2.png)
 
-After this steps the introspection will be occurred and object tree will be filled.
+After these steps the introspection will be occurred and the object tree will be available.
+![Objcct tree](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/ToolTree.png)
 
-Now available only one attached connection.
+At this time plugin has the restriction for only one attached connection.
