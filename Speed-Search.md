@@ -1,0 +1,2 @@
+In all placeses where presented lists, trees and tables you can use "Speed Search". Just enter what your are search for
+![Speed search](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/SpeedSearchMainTree.png)
