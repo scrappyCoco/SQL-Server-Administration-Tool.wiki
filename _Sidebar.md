@@ -4,3 +4,18 @@
   - [Object Properties](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Object-Properties)
   - [Speed Search](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Speed-Search)
 - Object Types
+  - Security
+    -- Login
+    -- Server Role
+    -- Cryptographic Provider
+    -- Credential
+    -- Certificate
+    -- Symmetric Key
+    -- Asymmetric Key
+    -- Server Audit
+    -- Server Audit Specification
+  - SQL Agent
+    -- Alert
+    -- Job
+    -- Schedule
+    -- Operator
