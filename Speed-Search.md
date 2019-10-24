@@ -1,2 +1,2 @@
-In all placeses where presented lists, trees and tables you can use "Speed Search". Just enter what your are search for
+In all placeses where presented lists, trees and tables you can use "Speed Search". Just enter what your are search for and it will be highlighted
 ![Speed search](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/SpeedSearchMainTree.png)
