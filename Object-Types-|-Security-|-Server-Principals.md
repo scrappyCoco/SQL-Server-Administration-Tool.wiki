@@ -1,1 +1,0 @@
-Object Types | Security | Server Principals
