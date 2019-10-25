@@ -17,5 +17,5 @@
   - SQL Agent
     - Alert
     - Job
-    - Schedule
+    - [Schedule](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Schedule)
     - Operator
