@@ -1,0 +1,2 @@
+There is available the dialog that can help to search for job by step command or database name.
+![FindJob](https://raw.githubusercontent.com/scrappyCoco/SQL-Server-Administration-Tool/master/screenshots/FindJob.png)
