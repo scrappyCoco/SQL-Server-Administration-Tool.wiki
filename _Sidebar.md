@@ -3,7 +3,7 @@
   - [Create or Drop Scripts](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Create-or-drop-scripts)
   - [Object Properties](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Object-Properties)
   - [Speed Search](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Speed-Search)
-- [Object Types](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/ObjectTypes)
+- [Object Types](https://github.com/scrappyCoco/SQL-Server-Administration-Tool/wiki/Object-Types)
   - Security
     - Login
     - Server Role
